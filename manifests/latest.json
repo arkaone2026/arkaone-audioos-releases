@@ -1,0 +1,60 @@
+{
+  "version": "v2.26.11.30.1001",
+  "boards": {
+    "rpi-arm64": {
+      "version": "v2.26.11.30.1001",
+      "arch": "arm64",
+      "rtProfile": "PREEMPT_RT",
+      "image": "arkaone-audioos-arm64-rpi-arm64-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "sha256": "a92fae201870c83e920b0f8a92d421c61422320a73a128a22e364e5c7ba7cb0f",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-audioos-arm64-rpi-arm64-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "otaBundle": "arkaone-ota-arm64-rpi-arm64-v2.26.11.30.1001.tar.gz",
+      "otaBundleSha256": "70faccddfaf41a11fab633cd2b556a17293020b1bdf9625b7074e8582a29ccd3",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-ota-arm64-rpi-arm64-v2.26.11.30.1001.tar.gz"
+    },
+    "rpi-zero2w": {
+      "version": "v2.26.11.30.1001",
+      "arch": "arm64",
+      "rtProfile": "PREEMPT_RT",
+      "image": "arkaone-audioos-arm64-rpi-zero2w-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "sha256": "3e735ef71a3a04d8e1eb05368ea60f304115f98b7a3a9cb3d57299924de23b47",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-audioos-arm64-rpi-zero2w-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "otaBundle": "arkaone-ota-arm64-rpi-zero2w-v2.26.11.30.1001.tar.gz",
+      "otaBundleSha256": "7724c39f8465c3e5d54db3cd6cfcf87b399bbb32d15dae4c333b687389799bd1",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-ota-arm64-rpi-zero2w-v2.26.11.30.1001.tar.gz"
+    },
+    "rpi5": {
+      "version": "v2.26.11.30.1001",
+      "arch": "arm64",
+      "rtProfile": "PREEMPT_RT",
+      "image": "arkaone-audioos-arm64-rpi5-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "sha256": "db8d844eb724be756cecfd0cbfc1ca2e5247f18086405766f3ff2dc63c747d4f",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-audioos-arm64-rpi5-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "otaBundle": "arkaone-ota-arm64-rpi5-v2.26.11.30.1001.tar.gz",
+      "otaBundleSha256": "1d4d67b05d8c857718c7b0e5d06c170f1aec4c6ef6467ced1bfeb738fc1d87cd",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-ota-arm64-rpi5-v2.26.11.30.1001.tar.gz"
+    },
+    "cubietruck": {
+      "version": "v2.26.11.30.1001",
+      "arch": "armv7",
+      "rtProfile": "PREEMPT_RT",
+      "image": "arkaone-audioos-armv7-cubietruck-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "sha256": "559a78b336209affe1ff1f33a3e3567f32c08f61c826a2e4b62ed6f825ad2118",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-audioos-armv7-cubietruck-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "otaBundle": "arkaone-ota-armv7-cubietruck-v2.26.11.30.1001.tar.gz",
+      "otaBundleSha256": "3be891f2b91ecf7dfb2e4a0a4bc98c66ca852526753dd3b1f55c963d42b32a1e",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-ota-armv7-cubietruck-v2.26.11.30.1001.tar.gz"
+    },
+    "x86_64-efi": {
+      "version": "v2.26.11.30.1001",
+      "arch": "x86_64",
+      "rtProfile": "PREEMPT_RT",
+      "image": "arkaone-audioos-x86_64-x86_64-efi-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "sha256": "10e31eaf9ae1a9c5ebc088c23780a99e92cbafc628ab4f99e959ff5db6ef38df",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-audioos-x86_64-x86_64-efi-PREEMPT_RT-v2.26.11.30.1001-enc.img.xz",
+      "otaBundle": "arkaone-ota-x86_64-x86_64-efi-v2.26.11.30.1001.tar.gz",
+      "otaBundleSha256": "10b7208b601b2e55ac9b2f6d5de1ad6cd5223d071dc04278f969cff063e83699",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.11.30.1001/arkaone-ota-x86_64-x86_64-efi-v2.26.11.30.1001.tar.gz"
+    }
+  }
+}
