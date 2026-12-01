@@ -1,60 +1,60 @@
 {
-  "version": "v2.26.12.01.1405",
+  "version": "v2.26.12.01.2159",
   "boards": {
     "rpi-arm64": {
-      "version": "v2.26.12.01.1405",
+      "version": "v2.26.12.01.2159",
       "arch": "arm64",
       "rtProfile": "PREEMPT_RT",
-      "image": "arkaone-audioos-arm64-rpi-arm64-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "sha256": "09095b7d9c8e264a271d958bd100a1b5ab114f56f04047ed50e6b268a3132144",
-      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-audioos-arm64-rpi-arm64-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "otaBundle": "arkaone-ota-arm64-rpi-arm64-v2.26.12.01.1405.tar.gz",
-      "otaBundleSha256": "bbd76d4d021166f56d8e6f2d4493fc920895468d3e365571d4add1a6738b8cf5",
-      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-ota-arm64-rpi-arm64-v2.26.12.01.1405.tar.gz"
+      "image": "arkaone-audioos-arm64-rpi-arm64-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "sha256": "b2bbe740d30c087a9ea9d485e94dd53ebf2d7bb6b2958eae8732a5f066222099",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-audioos-arm64-rpi-arm64-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "otaBundle": "arkaone-ota-arm64-rpi-arm64-v2.26.12.01.2159.tar.gz",
+      "otaBundleSha256": "2ea542e51efe0f640de5a3dcca0ec69d61924419879a27fe539edf48b5232497",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-ota-arm64-rpi-arm64-v2.26.12.01.2159.tar.gz"
     },
     "rpi-zero2w": {
-      "version": "v2.26.12.01.1405",
+      "version": "v2.26.12.01.2159",
       "arch": "arm64",
       "rtProfile": "PREEMPT_RT",
-      "image": "arkaone-audioos-arm64-rpi-zero2w-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "sha256": "a33f5f138ef963a8579319bc14e5a95e14ed420f2db2ed3028aff1247850b66e",
-      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-audioos-arm64-rpi-zero2w-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "otaBundle": "arkaone-ota-arm64-rpi-zero2w-v2.26.12.01.1405.tar.gz",
-      "otaBundleSha256": "32a1a18265fef58fb4beb596de81504b19a4d549dc35c629817146553fb35ad9",
-      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-ota-arm64-rpi-zero2w-v2.26.12.01.1405.tar.gz"
+      "image": "arkaone-audioos-arm64-rpi-zero2w-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "sha256": "09fca4927f7d1644c0c0b97e0c5b33e0fddea7d655bd1a2fa0f0fa8a62484cb0",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-audioos-arm64-rpi-zero2w-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "otaBundle": "arkaone-ota-arm64-rpi-zero2w-v2.26.12.01.2159.tar.gz",
+      "otaBundleSha256": "4d57d876cc7cf6252e4cc2ece120baa52ff894041ad422bd60b951cdf4056fea",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-ota-arm64-rpi-zero2w-v2.26.12.01.2159.tar.gz"
     },
     "rpi5": {
-      "version": "v2.26.12.01.1405",
+      "version": "v2.26.12.01.2159",
       "arch": "arm64",
       "rtProfile": "PREEMPT_RT",
-      "image": "arkaone-audioos-arm64-rpi5-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "sha256": "dbcbd6ac9176ca2e691b6569c779a11fbd57473ae14394175116efe68cdb413d",
-      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-audioos-arm64-rpi5-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "otaBundle": "arkaone-ota-arm64-rpi5-v2.26.12.01.1405.tar.gz",
-      "otaBundleSha256": "0dbeebb8d82db559429d4fe1f7edb643c121dccb7e7817e51d43f48242bc53da",
-      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-ota-arm64-rpi5-v2.26.12.01.1405.tar.gz"
+      "image": "arkaone-audioos-arm64-rpi5-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "sha256": "0ea6de68eaf34e9651249989917bd32f5ec93c85b3f13182ad686bc8f0c2f475",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-audioos-arm64-rpi5-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "otaBundle": "arkaone-ota-arm64-rpi5-v2.26.12.01.2159.tar.gz",
+      "otaBundleSha256": "6ab66b619a79d3e91c2408c90920c8b776a78c55db55bc6e4dd2cace8c981ecd",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-ota-arm64-rpi5-v2.26.12.01.2159.tar.gz"
     },
     "cubietruck": {
-      "version": "v2.26.12.01.1405",
+      "version": "v2.26.12.01.2159",
       "arch": "armv7",
       "rtProfile": "PREEMPT_RT",
-      "image": "arkaone-audioos-armv7-cubietruck-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "sha256": "7975275f6a5a91fc455c90a068069132cf1c21ec03975d7f9f33d4afa311d6f1",
-      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-audioos-armv7-cubietruck-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "otaBundle": "arkaone-ota-armv7-cubietruck-v2.26.12.01.1405.tar.gz",
-      "otaBundleSha256": "a7e8cd1faeae01965a13e9a56b436d07c651ab51f142f4ea02d91f5cedafc529",
-      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-ota-armv7-cubietruck-v2.26.12.01.1405.tar.gz"
+      "image": "arkaone-audioos-armv7-cubietruck-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "sha256": "a499c05fb76222e2832561624ba1e006ca88571bd3992136c09b9f09afa9d5b4",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-audioos-armv7-cubietruck-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "otaBundle": "arkaone-ota-armv7-cubietruck-v2.26.12.01.2159.tar.gz",
+      "otaBundleSha256": "465544c412dd1ec18571c243da48202ba24476e6e39307e021caa00f71fd0ec8",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-ota-armv7-cubietruck-v2.26.12.01.2159.tar.gz"
     },
     "x86_64-efi": {
-      "version": "v2.26.12.01.1405",
+      "version": "v2.26.12.01.2159",
       "arch": "x86_64",
       "rtProfile": "PREEMPT_RT",
-      "image": "arkaone-audioos-x86_64-x86_64-efi-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "sha256": "ade8f9d0351e1a8523ed3431d67b4582a47ca8f0802454abbda72bec7d0ab716",
-      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-audioos-x86_64-x86_64-efi-PREEMPT_RT-v2.26.12.01.1405-enc.img.xz",
-      "otaBundle": "arkaone-ota-x86_64-x86_64-efi-v2.26.12.01.1405.tar.gz",
-      "otaBundleSha256": "5f1801ac889b870d9374eb76df373392194a1d7287eb2cd2477db8d8339096f6",
-      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.1405/arkaone-ota-x86_64-x86_64-efi-v2.26.12.01.1405.tar.gz"
+      "image": "arkaone-audioos-x86_64-x86_64-efi-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "sha256": "d467e74035247af0cbee1eca2b00051e919b3df260787b918d349f0a69fa17ca",
+      "url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-audioos-x86_64-x86_64-efi-PREEMPT_RT-v2.26.12.01.2159-enc.img.xz",
+      "otaBundle": "arkaone-ota-x86_64-x86_64-efi-v2.26.12.01.2159.tar.gz",
+      "otaBundleSha256": "79c3641f6c963f59eaf2c0fe6cf3188a22365da83aeba7ccc0839636af0e2cd8",
+      "otaUrl": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/v2.26.12.01.2159/arkaone-ota-x86_64-x86_64-efi-v2.26.12.01.2159.tar.gz"
     }
   }
 }
