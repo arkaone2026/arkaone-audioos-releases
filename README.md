@@ -1,7 +1,7 @@
 # arkaone-audioOS — Complete User Manual
 
 **Product:** arkaone-audioOS (Version 2.0 — Kernel 6.18 PREEMPT_RT Appliance Build)  
-**Supported Devices:** Raspberry Pi (Zero 2 W, 3B+, CM3+, 4B, CM4, 5, CM5), Cubietruck, and Compatible ARM64 / x86_64 Media Streamers  
+**Supported Devices:** Raspberry Pi (Zero 2 W, 3B+, CM3+, 4B, CM4, 5, CM5), Radxa Cubie A5E, FriendlyElec NanoPi NEO3, Cubietruck, and Compatible ARM64 / x86_64 Media Streamers  
 **Website & Support:** `https://www.arkaone.net` • `contact@arkaone.net`  
 
 ---
@@ -48,6 +48,8 @@ arkaone-audioOS automatically adapts to your hardware's memory and processing ca
 | **Raspberry Pi 3B+ / CM3+** | 1 GB | Full bit-perfect & DSP playback, Room Correction FIR filters, Analog Vinyl Restorer, Smart Mixes & Recommendations, Voice Assistant ("Arka"), and AI Assistant (MCP) |
 | **Raspberry Pi 4B / CM4** | 2 - 8 GB | Full DSP suite, high-tap Room Correction, expanded RAM Track Preload, Voice Assistant ("Arka"), and Forensic Audio Explainer *(available on 4 GB+ models)* |
 | **Raspberry Pi 5 / CM5** | 4 - 8 GB | Full DSP suite, high-rate upsampling, Forensic Audio Explainer, Voice Assistant ("Arka"), and ultra-fast library indexing |
+| **Radxa Cubie A5E** | 2 - 4 GB | Octa-core ARM64 (`sun55i-a527`), bit-perfect PCM & DSD playback, Parametric EQ, Phone-Mic & REW Room Correction, Quality Guard, AirPlay, Voice Assistant ("Arka"), and AI Assistant (MCP) |
+| **FriendlyElec NanoPi NEO3** | 1 - 2 GB | Quad-core ARM64 (`rk3328`), compact headless bit-perfect PCM & DSD streamer, Parametric EQ, Room Correction, Quality Guard, AirPlay, Voice Assistant ("Arka"), and Smart Mixes |
 | **Cubietruck** | 2 GB | Bit-perfect PCM & DSD playback, Parametric EQ, Room Correction, Quality Guard, AirPlay, Voice Assistant ("Arka"), and AI Assistant (MCP) |
 | **x86_64 Mini PC / NUC** | 4 - 32 GB | Full studio headroom for DSD512, 768 kHz PCM, multi-band EQ, Room Correction, Voice Assistant ("Arka"), and Forensic Audio Explainer |
 
