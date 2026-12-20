@@ -166,7 +166,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: clamp(0.45rem, 1.5vw, 1rem);
-  min-block-size: clamp(60px, 7dvh, 70px);
+  min-block-size: clamp(56px, 6.5dvh, 66px);
 }
 
 @media (max-width: 519px) {
@@ -195,7 +195,7 @@ a {
 
 .brand-logo-img {
   display: block;
-  block-size: 48px;
+  block-size: 40px;
   inline-size: auto;
   border-radius: var(--radius-sm);
   object-fit: contain;
