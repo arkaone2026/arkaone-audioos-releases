@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem('color-scheme');
+      if (s === 'light' || s === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = s;
+      }
+    } catch (e) {}
+  </script>
+  <title>arkaone-audioOS | Bit-Perfect PREEMPT_RT Linux Audio Appliance</title>
+  <meta name="description" content="arkaone-audioOS is a real-time PREEMPT_RT Linux audio transport with hybrid Rust + C + Go + Vue 3 architecture, RAM-resident SquashFS images, Forensic Quality Guard, and Room Correction.">
+  <meta name="theme-color" content="#0B192C">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#overview" class="brand-block" aria-label="arkaone-audioOS home">
+        <span class="brand-mark" aria-hidden="true">A1</span>
+        <span class="brand-subname">arkaone<span>-audioOS</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <span aria-hidden="true">☰</span>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#overview" class="nav-link" aria-current="true">Overview</a></li>
+          <li><a href="#architecture" class="nav-link">Architecture</a></li>
+          <li><a href="#dsp" class="nav-link">DSP &amp; Forensics</a></li>
+          <li><a href="#ecosystem" class="nav-link">Ecosystem</a></li>
+          <li><a href="#boards" class="nav-link">Boards</a></li>
+          <li><a href="#editions" class="nav-link">Editions</a></li>
+          <li><a href="#quickstart" class="nav-link">Quick Start</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" type="button" aria-label="Toggle color theme">
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <a href="#editions" class="btn btn-primary btn-sm">Get AudioOS</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="overview" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Real-Time Audiophile Linux Appliance</span>
+          <h1 class="hero-title">
+            Pure Bit-Perfect Sound on <span class="gold">arkaone-audioOS</span>
+          </h1>
+          <p class="hero-lead">
+            A dedicated headless music streamer and DSP appliance built on PREEMPT_RT Linux, a hybrid Rust + C + Go + Vue 3 stack, and an ultra-lean 18–42 MB RAM-resident SquashFS root.
+          </p>
+          <div class="hero-badges">
+            <span class="spec-pill">768 kHz / 32-bit PCM</span>
+            <span class="spec-pill">Native DSD512</span>
+            <span class="spec-pill">RAM Track Preload</span>
+            <span class="spec-pill">8 Supported Boards</span>
+            <span class="spec-pill">LUKS2 Hardware Lock</span>
+          </div>
+          <div class="hero-cta">
+            <a href="#quickstart" class="btn btn-primary">Quick Start Guide</a>
+            <a href="#editions" class="btn btn-secondary">Free Core &amp; Audiophile Pro</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Signal path overview">
+          <div class="hero-panel-header">
+            <span>Deterministic Audio Pipeline</span>
+            <span>PREEMPT_RT</span>
+          </div>
+          <div class="signal-chain">
+            <div class="signal-step">
+              <div><strong>1. Memory-First Source</strong><br><small>USB / NAS / Cloud preloaded to RAM</small></div>
+              <span>Zero Disk Noise</span>
+            </div>
+            <div class="signal-step">
+              <div><strong>2. Rust + C Audio Core</strong><br><small>Bit-exact or 64-bit float DSP</small></div>
+              <span>SCHED_FIFO</span>
+            </div>
+            <div class="signal-step">
+              <div><strong>3. Quality Guard &amp; Room EQ</strong><br><small>PCM forensics, De-Clip, REW FIR</small></div>
+              <span>Audiophile Pro</span>
+            </div>
+            <div class="signal-step">
+              <div><strong>4. Direct ALSA Hardware</strong><br><small>USB UAC2 / I2S HAT unmixed</small></div>
+              <span>0dBFS Bit-Perfect</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">System Architecture</span>
+          <h2 class="section-title">Engineered for 24/7 Appliance Stability</h2>
+          <p class="section-subtitle">
+            Every layer of arkaone-audioOS separates real-time audio transport from storage I/O and control-plane UI.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card card-accent-top">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3>PREEMPT_RT &amp; RAM-Root</h3>
+            <p>Boots a compact Buildroot SquashFS image directly into RAM with persistent state on Partition 2 and LUKS2 hardware-locked encryption.</p>
+          </article>
+          <article class="card card-teal-top">
+            <div class="card-icon" aria-hidden="true">🦀</div>
+            <h3>Hybrid Rust + C + Go</h3>
+            <p>Real-time audio decoding and DSP run in Rust &amp; C, supervised by a Go control plane with engine watchdog and memory guard.</p>
+          </article>
+          <article class="card card-accent-top">
+            <div class="card-icon" aria-hidden="true">💾</div>
+            <h3>RAM Track Preload</h3>
+            <p>Upcoming tracks are staged into memory so SD cards, USB drives, and SMB/NFS shares stay silent during critical listening.</p>
+          </article>
+          <article class="card card-teal-top">
+            <div class="card-icon" aria-hidden="true">📱</div>
+            <h3>Auto-Adaptive Vue 3 UI</h3>
+            <p>One interface automatically adapts across 7"/10" HDMI touchscreens (<code>?kiosk=1</code>), phones, tablets, desktops, and 10-ft TVs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DSP & Forensics -->
+    <section id="dsp" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Studio DSP &amp; Acoustics</span>
+          <h2 class="section-title">Forensic Restoration &amp; Room Calibration</h2>
+          <p class="section-subtitle">
+            Keep pure bit-perfect fast-path whenever masters are clean, or engage surgical restoration when recordings need help.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Audio Quality Guard &amp; Restorer</h3>
+            <p>Deterministic PCM inspector profiling cutoff, true-peak/ISP, crest factor, LSB entropy, and clicks/pops/rumble with Auto Enhance, Propose, Manual, and Bypass modes.</p>
+            <ul class="feature-list">
+              <li>Soft Cubic De-Clipper &amp; -0.3 dBTP ISP Guard</li>
+              <li>Vinyl De-Clicker / De-Popper &amp; 20 Hz Rumble Filter</li>
+              <li>Bandwidth Extension (BWE) &amp; Trust Score</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Room Correction &amp; REW EQ</h3>
+            <p>Measure your room directly from a phone microphone or import Room EQ Wizard (REW) filters for phase-accurate FIR and parametric correction.</p>
+            <ul class="feature-list">
+              <li>Acoustic Calibrator with guided sweep capture</li>
+              <li>Multi-band Vertical Parametric EQ &amp; Sound Voicing</li>
+              <li>Calibrated ANSI C16.5 Analog VU Meter</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Library Audit &amp; Smart DJ</h3>
+            <p>Audit your collection for fake hi-res or clipped masters, and generate instant mixes with an offline taste engine and natural-language NLU.</p>
+            <ul class="feature-list">
+              <li>Library Audit View for lossless verification</li>
+              <li>Offline Smart Playlists &amp; Recommendations</li>
+              <li>Read-only music storage protection</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem -->
+    <section id="ecosystem" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Connectivity &amp; Intelligence</span>
+          <h2 class="section-title">Streaming Renderers, Offline Voice &amp; AI</h2>
+          <p class="section-subtitle">
+            Seamless wireless casting, offline voice commands, and modern appliance management built in.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Audiophile Renderers</h3>
+            <p>Stream directly from your favorite apps with automatic source switching and hardware DAC handoff.</p>
+            <ul class="feature-list">
+              <li>Spotify Soloist &amp; AirPlay Metadata</li>
+              <li>UPnP / DLNA Renderer &amp; Bluetooth Audio</li>
+              <li>Internet Radio &amp; Cloud OAuth Drives</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>"Arka" Voice &amp; MCP Server</h3>
+            <p>Control playback hands-free with a 100% offline NLU engine (&lt; 5 ms, &lt; 5 MB RAM) or connect external AI assistants via MCP.</p>
+            <ul class="feature-list">
+              <li>Zero-cloud voice command parsing</li>
+              <li>Built-in Model Context Protocol (MCP) server</li>
+              <li>Extensible Plugin SDK &amp; Slot Host</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Appliance Ops &amp; Security</h3>
+            <p>Designed for headless reliability with atomic updates, live diagnostics, and full system backup/restore.</p>
+            <ul class="feature-list">
+              <li>Unified <code>.ao-ota</code> Over-the-Air Updates</li>
+              <li>Live Log Viewer &amp; System Telemetry</li>
+              <li>Custom Themes, Wallpapers &amp; Backup/Restore</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Hardware -->
+    <section id="boards" class="section section-strip">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Hardware Compatibility</span>
+          <h2 class="section-title">Supported Boards (ARM64, ARMv7 &amp; x86_64)</h2>
+          <p class="section-subtitle">
+            Pre-configured kernels, device trees, and RAM-aware feature scaling across 8 supported platforms.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter boards by architecture">
+          <button class="filter-btn" type="button" data-arch="all" aria-pressed="true">All (8)</button>
+          <button class="filter-btn" type="button" data-arch="arm64" aria-pressed="false">ARM64 (6)</button>
+          <button class="filter-btn" type="button" data-arch="armv7" aria-pressed="false">ARMv7 (1)</button>
+          <button class="filter-btn" type="button" data-arch="x86_64" aria-pressed="false">x86_64 (1)</button>
+        </div>
+
+        <div class="grid-4">
+          <article class="card board-card" data-arch="arm64">
+            <div class="board-meta"><span>ARM64</span><span>1–8 GB RAM</span></div>
+            <h3>Raspberry Pi 3B+ / 4B / CM4</h3>
+            <p>Target: <code>rpi-arm64</code>. Full bit-perfect PCM/DSD, Room Correction FIR, Quality Guard, Smart Mixes, Voice &amp; MCP.</p>
+          </article>
+          <article class="card board-card" data-arch="arm64">
+            <div class="board-meta"><span>ARM64</span><span>4–8 GB RAM</span></div>
+            <h3>Raspberry Pi 5 / CM5</h3>
+            <p>Target: <code>rpi5</code>. Full DSP suite, high-rate upsampling, Forensic Audio Explainer, and ultra-fast indexing.</p>
+          </article>
+          <article class="card board-card" data-arch="arm64">
+            <div class="board-meta"><span>ARM64</span><span>512 MB RAM</span></div>
+            <h3>Raspberry Pi Zero 2 W</h3>
+            <p>Target: <code>rpi-zero2w</code>. Ultra-lean headless streamer with PCM/DSD, Parametric EQ, Quality Guard, AirPlay &amp; UPnP.</p>
+          </article>
+          <article class="card board-card" data-arch="arm64">
+            <div class="board-meta"><span>ARM64</span><span>2–4 GB RAM</span></div>
+            <h3>Radxa Cubie A5E</h3>
+            <p>Target: <code>radxa-cubie-a5e</code>. Octa-core sun55i-a527 with HDMI touch kiosk support, AIC8800 Wi-Fi/BT, and full DSP.</p>
+          </article>
+          <article class="card board-card" data-arch="arm64">
+            <div class="board-meta"><span>ARM64</span><span>1–2 GB RAM</span></div>
+            <h3>NanoPi NEO3</h3>
+            <p>Target: <code>nanopi-neo3</code>. Compact RK3328 headless transport with bit-perfect PCM/DSD, EQ, Room Correction &amp; AirPlay.</p>
+          </article>
+          <article class="card board-card" data-arch="arm64">
+            <div class="board-meta"><span>ARM64</span><span>1–2 GB RAM</span></div>
+            <h3>NanoPi NEO3 Plus</h3>
+            <p>Target: <code>nanopi-neo3-plus</code>. Dedicated ARM64 network audio endpoint with full Quality Guard and Voice control.</p>
+          </article>
+          <article class="card board-card" data-arch="armv7">
+            <div class="board-meta"><span>ARMv7</span><span>2 GB RAM</span></div>
+            <h3>Cubietruck</h3>
+            <p>Target: <code>cubietruck</code>. Classic 32-bit ARM audiophile board with full bit-perfect playback, DSP, AirPlay, and MCP.</p>
+          </article>
+          <article class="card board-card" data-arch="x86_64">
+            <div class="board-meta"><span>x86_64</span><span>4–32 GB RAM</span></div>
+            <h3>x86_64 Mini PC / NUC</h3>
+            <p>Target: <code>x86_64-efi</code>. Hybrid EFI + Legacy BIOS boot with LUKS2 encryption and maximum headroom for DSD512 &amp; 768 kHz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editions & Community Support (Volumio Model) -->
+    <section id="editions" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparent Licensing &amp; Support</span>
+          <h2 class="section-title">Free Core Forever. Pay Only for Studio Pro.</h2>
+          <p class="section-subtitle">
+            Like Volumio, arkaone-audioOS separates voluntary community donations for the Free Core from paid Audiophile Pro license keys.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card edition-card card-teal-top">
+            <span class="edition-badge badge-free">Forever Free</span>
+            <h3>Free Core Edition</h3>
+            <p>Everything needed for pure, uncolored bit-perfect playback and daily listening—free with no subscription required.</p>
+            <ul class="feature-list">
+              <li>Bit-perfect PCM (up to 768 kHz) &amp; Native DSD (up to DSD512)</li>
+              <li>RAM Track Preload &amp; Read-Only Music Storage</li>
+              <li>Spotify Soloist, AirPlay, UPnP/DLNA, Bluetooth &amp; Radio</li>
+              <li>Offline "Arka" Voice Assistant &amp; Auto-Adaptive Touch/Web UI</li>
+              <li>Unified <code>.ao-ota</code> System Updates &amp; Backups</li>
+            </ul>
+          </article>
+
+          <article class="card edition-card card-accent-top">
+            <span class="edition-badge badge-pro">Pro License Key</span>
+            <h3>Audiophile Pro Edition</h3>
+            <p>Unlock studio-grade acoustic measurement, forensic audio restoration, and cloud integrations with a hardware-bound license.</p>
+            <ul class="feature-list">
+              <li>Audio Quality Guard &amp; Forensic Restorer (De-Clip, De-Click, BWE)</li>
+              <li>Phone-Mic Acoustic Calibrator &amp; REW Room Correction FIR</li>
+              <li>Multi-band Parametric EQ Studio &amp; Library Audit Tools</li>
+              <li>Cloud OAuth Music Drives &amp; Forensic Audio Explainer</li>
+              <li>Direct licensing support via <a href="mailto:audioos@arkaone.net"><strong>audioos@arkaone.net</strong></a></li>
+            </ul>
+            <div style="margin-block-start: auto; padding-block-start: 0.75rem;">
+              <a href="mailto:audioos@arkaone.net?subject=arkaone-audioOS%20Audiophile%20Pro%20License" class="btn btn-primary">Request Pro License Key</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="donate-strip">
+          <div>
+            <h3>Support Free Core Development (Voluntary Contribution)</h3>
+            <p>
+              Enjoying the Free Core edition? Voluntary contributions directly fund SBC test boards, USB/I2S DAC hardware, PREEMPT_RT kernel lab equipment, and OTA mirror hosting.
+            </p>
+          </div>
+          <div class="donate-actions">
+            <a href="mailto:audioos@arkaone.net?subject=arkaone-audioOS%20Community%20Contribution%20(UPI%20%2F%20Razorpay)" class="btn btn-primary">Contribute (India / UPI)</a>
+            <a href="mailto:audioos@arkaone.net?subject=arkaone-audioOS%20Community%20Contribution%20(International)" class="btn btn-teal">Contribute (International)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start -->
+    <section id="quickstart" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">3-Step Deployment</span>
+          <h2 class="section-title">From Flash to First Note in Minutes</h2>
+          <p class="section-subtitle">
+            Download the compressed <code>.img.xz</code> image for your board and flash it with balenaEtcher, Raspberry Pi Imager, Rufus, or <code>dd</code>.
+          </p>
+        </div>
+
+        <div class="download-box card card-accent-top" id="release-downloader">
+          <div class="download-box-head">
+            <div>
+              <h3>Download Latest Release Image</h3>
+              <p class="download-meta" id="releaseVersionText">Checking latest release from GitHub…</p>
+            </div>
+            <a
+              id="githubReleasesLink"
+              href="https://github.com/arkaone2026/arkaone-audioos-releases/releases/latest"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-secondary btn-sm"
+            >View All Releases ↗</a>
+          </div>
+          <div class="download-controls">
+            <label for="boardSelect" class="sr-only">Select Target Board</label>
+            <select id="boardSelect" class="board-select">
+              <option value="rpi-arm64">Raspberry Pi 3B+ / 4B / CM4 (rpi-arm64)</option>
+              <option value="rpi5">Raspberry Pi 5 / CM5 (rpi5)</option>
+              <option value="rpi-zero2w">Raspberry Pi Zero 2 W (rpi-zero2w)</option>
+              <option value="radxa-cubie-a5e">Radxa Cubie A5E (radxa-cubie-a5e)</option>
+              <option value="nanopi-neo3">FriendlyElec NanoPi NEO3 (nanopi-neo3)</option>
+              <option value="nanopi-neo3-plus">FriendlyElec NanoPi NEO3 Plus (nanopi-neo3-plus)</option>
+              <option value="cubietruck">Cubietruck ARMv7 (cubietruck)</option>
+              <option value="x86_64-efi">x86_64 Mini PC / NUC (x86_64-efi)</option>
+            </select>
+            <a
+              id="downloadImageBtn"
+              href="https://github.com/arkaone2026/arkaone-audioos-releases/releases/latest"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary"
+            >Download .img.xz</a>
+          </div>
+          <p class="download-file-note" id="releaseAssetInfo">Select your board to download the latest compressed <code>.img.xz</code> image.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>1. Flash Your Storage</h3>
+            <p>Write <code>arkaone-audioos-&lt;board&gt;.img.xz</code> to an 8 GB+ microSD card or USB/NVMe drive—no manual decompression needed.</p>
+            <div class="code-box">xzcat arkaone-audioos-rpi-arm64.img.xz | sudo dd of=/dev/rdisk4 bs=4m</div>
+          </article>
+          <article class="card">
+            <h3>2. Boot &amp; Setup Wizard</h3>
+            <p>Power on your board with your USB or I2S DAC connected. Complete the 7-step Setup Wizard to configure hostname, network, and output device.</p>
+          </article>
+          <article class="card">
+            <h3>3. Open the Player</h3>
+            <p>Connect from any phone, tablet, desktop, or attached HDMI touchscreen at your local mDNS address:</p>
+            <div class="code-box">http://arkaone-audioos.local</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>arkaone-audioOS</h4>
+          <p style="font-size:0.88rem; color:#94A3B8;">
+            Bit-perfect PREEMPT_RT Linux audio appliance by <strong>arkaone</strong>. Built for pure, uninterrupted music reproduction.
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#dsp">DSP &amp; Forensics</a></li>
+            <li><a href="#boards">Supported Boards</a></li>
+            <li><a href="#editions">Editions &amp; Donate</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact &amp; Licensing</h4>
+          <ul class="footer-links">
+            <li>Email: <a href="mailto:audioos@arkaone.net">audioos@arkaone.net</a></li>
+            <li>Mobile: <a href="tel:+917907157650">+91 7907157650</a></li>
+            <li>Website: <a href="https://www.arkaone.net" target="_blank" rel="noopener">www.arkaone.net</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 arkaone. All rights reserved.</span>
+        <span>arkaone-audioOS • PREEMPT_RT Linux Audio Appliance</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
