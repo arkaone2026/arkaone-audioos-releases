@@ -909,16 +909,14 @@ a {
 }
 
 .donate-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 0.65rem;
-  justify-content: flex-start;
 }
 
-@media (min-width: 860px) {
-  .donate-actions {
-    justify-content: flex-end;
-  }
+.donate-actions .btn {
+  inline-size: 100%;
+  white-space: nowrap;
 }
 
 /* Embedded Release Downloader */
