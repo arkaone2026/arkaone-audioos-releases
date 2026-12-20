@@ -12,9 +12,130 @@
       }
     } catch (e) {}
   </script>
-  <title>arkaone-audioOS | Bit-Perfect PREEMPT_RT Linux Audio Appliance</title>
-  <meta name="description" content="arkaone-audioOS is a real-time PREEMPT_RT Linux audio transport with hybrid Rust + C + Go + Vue 3 architecture, RAM-resident SquashFS images, Forensic Quality Guard, and Room Correction.">
+  <title>arkaone-audioOS | Bit-Perfect Audiophile Linux Audio OS &amp; Music Streamer</title>
+  <link rel="canonical" href="https://audioos.arkaone.net/">
+  <meta name="description" content="arkaone-audioOS is a free, bit-perfect PREEMPT_RT Linux audio OS and headless music player for Raspberry Pi, Radxa Cubie A5E, NanoPi, Cubietruck, and x86_64. Supports 768kHz/32-bit PCM, native DSD512, RAM Track Preload, Room Correction (REW), Parametric EQ, Vinyl De-Clicker, AirPlay, UPnP, and Spotify Connect.">
+  <meta name="keywords" content="audiophile linux os, bit-perfect audio player, linux music streamer os, raspberry pi audio os, dsd512 linux player, 768khz pcm streamer, preempt_rt audio os, headless music server, usb dac linux player, i2s hat streamer, room correction fir linux, parametric eq audio os, vinyl de-clicker, radxa cubie a5e audio, nanopi neo3 streamer, x86_64 audiophile os, arkaone-audioOS">
+  <meta name="author" content="arkaone">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#0B192C">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Open Graph / Social Meta Tags -->
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="arkaone-audioOS">
+  <meta property="og:title" content="arkaone-audioOS | Bit-Perfect Audiophile Linux Audio OS &amp; Music Streamer">
+  <meta property="og:description" content="Dedicated PREEMPT_RT Linux music streamer &amp; DSP appliance with 768kHz PCM, native DSD512, RAM Track Preload, Audio Quality Guard, Room Correction, and 8 supported boards.">
+  <meta property="og:url" content="https://audioos.arkaone.net/">
+  <meta property="og:image" content="https://audioos.arkaone.net/assets/gallery/06-home-dashboard.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="arkaone-audioOS Bit-Perfect Linux Audio Player Dashboard">
+
+  <!-- Twitter / X Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="arkaone-audioOS | Bit-Perfect Audiophile Linux Audio OS &amp; Music Streamer">
+  <meta name="twitter:description" content="Bit-perfect PREEMPT_RT Linux audio OS for Raspberry Pi, Radxa, NanoPi, Cubietruck &amp; x86_64 with DSD512, 768kHz PCM, RAM Preload, REW Room Correction &amp; Quality Guard.">
+  <meta name="twitter:image" content="https://audioos.arkaone.net/assets/gallery/06-home-dashboard.png">
+  <meta name="twitter:image:alt" content="arkaone-audioOS Bit-Perfect Linux Audio Player Dashboard">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://audioos.arkaone.net/#organization",
+        "name": "arkaone",
+        "url": "https://www.arkaone.net/",
+        "email": "audioos@arkaone.net",
+        "telephone": "+91-7907157650",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "audioos@arkaone.net",
+          "telephone": "+91-7907157650",
+          "contactType": "customer support",
+          "areaServed": "Worldwide"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://audioos.arkaone.net/#website",
+        "url": "https://audioos.arkaone.net/",
+        "name": "arkaone-audioOS",
+        "description": "Bit-perfect PREEMPT_RT Linux audio OS and headless audiophile music streamer.",
+        "publisher": { "@id": "https://audioos.arkaone.net/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://audioos.arkaone.net/#software",
+        "name": "arkaone-audioOS",
+        "url": "https://audioos.arkaone.net/",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Audiophile Music Player & Linux Audio OS",
+        "operatingSystem": "Linux (PREEMPT_RT ARM64, ARMv7, x86_64)",
+        "softwareVersion": "2.0",
+        "downloadUrl": "https://audioos.arkaone.net/#quickstart",
+        "screenshot": [
+          "https://audioos.arkaone.net/assets/gallery/06-home-dashboard.png",
+          "https://audioos.arkaone.net/assets/gallery/09-system-settings.png",
+          "https://audioos.arkaone.net/assets/gallery/08-dsp-quality-guard.png"
+        ],
+        "featureList": [
+          "Bit-perfect PCM up to 768 kHz / 32-bit and Native DSD512",
+          "PREEMPT_RT Linux kernel with RAM-resident SquashFS root",
+          "Zero-Bus RAM Track Preload",
+          "Audio Quality Guard & Forensic Restorer (De-Clip, Vinyl De-Click, BWE)",
+          "Phone-Mic Acoustic Calibrator & REW FIR Room Correction",
+          "Parametric Equalizer & Calibrated ANSI C16.5 Analog VU Meter",
+          "Spotify Soloist, AirPlay, UPnP/DLNA, Bluetooth & Internet Radio",
+          "Offline Arka Voice Assistant & Built-in MCP Server"
+        ],
+        "author": { "@id": "https://audioos.arkaone.net/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "description": "Free Core Edition (Forever Free); optional Audiophile Pro license available."
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://audioos.arkaone.net/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is arkaone-audioOS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "arkaone-audioOS is a dedicated, headless audiophile music streamer and DSP operating system built on PREEMPT_RT Linux with a hybrid Rust, C, Go, and Vue 3 architecture and RAM-resident SquashFS execution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which hardware boards and audio formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "arkaone-audioOS currently supports 8 devices across ARM64, ARMv7, and x86_64 (Raspberry Pi 3B+/4B/CM4/5/CM5/Zero 2 W, Radxa Cubie A5E, FriendlyElec NanoPi NEO3 & NEO3 Plus, Cubietruck, and x86_64 Mini PCs) with bit-perfect PCM up to 768 kHz / 32-bit and native DSD512."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is arkaone-audioOS free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The Free Core Edition is free forever with bit-perfect PCM/DSD playback, RAM Track Preload, Spotify Soloist, AirPlay, UPnP/DLNA, Bluetooth, offline voice control, and OTA updates. Audiophile Pro unlocks studio DSP, Forensic Quality Guard, Room Correction, and Cloud Drives."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -40,11 +161,12 @@
         <ul id="site-menu" class="site-menu" popover="auto">
           <li><a href="#overview" class="nav-link" aria-current="true">Overview</a></li>
           <li><a href="#architecture" class="nav-link">Architecture</a></li>
-          <li><a href="#dsp" class="nav-link">DSP &amp; Forensics</a></li>
-          <li><a href="#ecosystem" class="nav-link">Ecosystem</a></li>
+          <li><a href="#dsp" class="nav-link">DSP</a></li>
           <li><a href="#boards" class="nav-link">Boards</a></li>
           <li><a href="#editions" class="nav-link">Editions</a></li>
           <li><a href="#quickstart" class="nav-link">Quick Start</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#userguide" class="nav-link">User Guide</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -63,10 +185,10 @@
     <!-- Hero -->
     <section id="overview" class="hero">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-main">
           <span class="eyebrow">Real-Time Audiophile Linux Appliance</span>
           <h1 class="hero-title">
-            Pure Bit-Perfect Sound on <span class="gold">arkaone-audioOS</span>
+            Bit-Perfect Sound on <span class="gold">arkaone-audioOS</span>
           </h1>
           <p class="hero-lead">
             A dedicated headless music streamer and DSP appliance built on PREEMPT_RT Linux, a hybrid Rust + C + Go + Vue 3 stack, and an ultra-lean 18–42 MB RAM-resident SquashFS root.
@@ -75,37 +197,81 @@
             <span class="spec-pill">768 kHz / 32-bit PCM</span>
             <span class="spec-pill">Native DSD512</span>
             <span class="spec-pill">RAM Track Preload</span>
-            <span class="spec-pill">8 Supported Boards</span>
+            <span class="spec-pill">8 Supported Devices (More in Pipeline)</span>
             <span class="spec-pill">LUKS2 Hardware Lock</span>
           </div>
           <div class="hero-cta">
             <a href="#quickstart" class="btn btn-primary">Quick Start Guide</a>
             <a href="#editions" class="btn btn-secondary">Free Core &amp; Audiophile Pro</a>
           </div>
+
+          <div class="hero-panel" aria-label="Signal path overview">
+            <div class="hero-panel-header">
+              <span>Deterministic Audio Pipeline</span>
+              <span>PREEMPT_RT</span>
+            </div>
+            <div class="signal-chain">
+              <div class="signal-step">
+                <div><strong>1. Memory-First Source</strong><br><small>USB / NAS / Cloud preloaded to RAM</small></div>
+                <span>Zero Disk Noise</span>
+              </div>
+              <div class="signal-step">
+                <div><strong>2. Rust + C Audio Core</strong><br><small>Bit-exact or 64-bit float DSP</small></div>
+                <span>SCHED_FIFO</span>
+              </div>
+              <div class="signal-step">
+                <div><strong>3. Quality Guard &amp; Room EQ</strong><br><small>PCM forensics, De-Clip, REW FIR</small></div>
+                <span>Audiophile Pro</span>
+              </div>
+              <div class="signal-step">
+                <div><strong>4. Direct ALSA Hardware</strong><br><small>USB UAC2 / I2S HAT unmixed</small></div>
+                <span>0dBFS Bit-Perfect</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-contribute-bar">
+            <div>
+              <span class="hero-contribute-badge">Community Supported</span>
+              <strong>Support arkaone-audioOS Free Core</strong> — Voluntary contributions help fund test SBCs, USB/I2S DACs &amp; OTA hosting.
+            </div>
+            <div class="hero-contribute-actions">
+              <a href="#editions" class="btn btn-primary btn-sm">Contribute Now</a>
+              <a href="#editions" class="btn btn-teal btn-sm">Get Audiophile Pro</a>
+            </div>
+          </div>
         </div>
 
-        <aside class="hero-panel" aria-label="Signal path overview">
+        <aside class="hero-features-aside" aria-label="Key features overview">
           <div class="hero-panel-header">
-            <span>Deterministic Audio Pipeline</span>
-            <span>PREEMPT_RT</span>
+            <span>Main Features</span>
+            <span>All-In-One</span>
           </div>
-          <div class="signal-chain">
-            <div class="signal-step">
-              <div><strong>1. Memory-First Source</strong><br><small>USB / NAS / Cloud preloaded to RAM</small></div>
-              <span>Zero Disk Noise</span>
-            </div>
-            <div class="signal-step">
-              <div><strong>2. Rust + C Audio Core</strong><br><small>Bit-exact or 64-bit float DSP</small></div>
-              <span>SCHED_FIFO</span>
-            </div>
-            <div class="signal-step">
-              <div><strong>3. Quality Guard &amp; Room EQ</strong><br><small>PCM forensics, De-Clip, REW FIR</small></div>
-              <span>Audiophile Pro</span>
-            </div>
-            <div class="signal-step">
-              <div><strong>4. Direct ALSA Hardware</strong><br><small>USB UAC2 / I2S HAT unmixed</small></div>
-              <span>0dBFS Bit-Perfect</span>
-            </div>
+          <div class="hero-highlights">
+            <a href="#dsp" class="hero-highlight-card">
+              <strong>Quality Guard &amp; Forensic Restorer</strong>
+              <span>PCM inspector, De-Clip, Vinyl De-Click &amp; BWE</span>
+            </a>
+            <a href="#dsp" class="hero-highlight-card">
+              <strong>Room Correction &amp; Parametric EQ</strong>
+              <span>Phone-mic calibrator, REW FIR &amp; ANSI VU Meter</span>
+            </a>
+            <a href="#ecosystem" class="hero-highlight-card">
+              <strong>Audiophile Streaming Renderers</strong>
+              <span>Spotify Soloist, AirPlay, UPnP/DLNA &amp; Bluetooth</span>
+            </a>
+            <a href="#ecosystem" class="hero-highlight-card">
+              <strong>Offline "Arka" Voice &amp; MCP Server</strong>
+              <span>&lt; 5 ms local NLU + AI assistant integration</span>
+            </a>
+            <a href="#architecture" class="hero-highlight-card">
+              <strong>Auto-Adaptive Touch &amp; Web UI</strong>
+              <span>7"/10" HDMI kiosk, mobile, desktop &amp; 10-ft TV</span>
+            </a>
+            <a href="#boards" class="hero-highlight-card">
+              <strong>8+ Devices &amp; Atomic .ao-ota Updates</strong>
+              <span>Raspberry Pi, Radxa A5E, NanoPi, Cubietruck &amp; x86_64</span>
+            </a>
           </div>
         </aside>
       </div>
@@ -238,9 +404,9 @@
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Hardware Compatibility</span>
-          <h2 class="section-title">Supported Boards (ARM64, ARMv7 &amp; x86_64)</h2>
+          <h2 class="section-title">Supported Devices (ARM64, ARMv7 &amp; x86_64)</h2>
           <p class="section-subtitle">
-            Pre-configured kernels, device trees, and RAM-aware feature scaling across 8 supported platforms.
+            Pre-configured kernels, device trees, and RAM-aware feature scaling — currently supporting 8 devices, with more devices in the pipeline.
           </p>
         </div>
 
@@ -296,14 +462,14 @@
       </div>
     </section>
 
-    <!-- Editions & Community Support (Volumio Model) -->
+    <!-- Editions & Community Support -->
     <section id="editions" class="section">
       <div class="container">
         <div class="section-header">
           <span class="eyebrow">Transparent Licensing &amp; Support</span>
           <h2 class="section-title">Free Core Forever. Pay Only for Studio Pro.</h2>
           <p class="section-subtitle">
-            Like Volumio, arkaone-audioOS separates voluntary community donations for the Free Core from paid Audiophile Pro license keys.
+            arkaone-audioOS separates voluntary community contributions for the Free Core from paid Audiophile Pro license keys.
           </p>
         </div>
 
@@ -419,6 +585,193 @@
         </div>
       </div>
     </section>
+
+    <!-- Live QEMU Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Real QEMU Appliance Walkthrough</span>
+          <h2 class="section-title">Setup to Playback Gallery</h2>
+          <p class="section-subtitle">
+            Every screenshot below was captured automatically from a live <code>arkaone-audioOS</code> ARM64 image booting in QEMU—from First-Boot Setup Wizard to Dashboard, Equalizer DSP, and Isolated USB DAC Output.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter gallery by stage">
+          <button class="gallery-filter-btn filter-btn" type="button" data-stage="all" aria-pressed="true">All (8)</button>
+          <button class="gallery-filter-btn filter-btn" type="button" data-stage="setup" aria-pressed="false">Setup Wizard (5)</button>
+          <button class="gallery-filter-btn filter-btn" type="button" data-stage="player" aria-pressed="false">Player &amp; DSP (2)</button>
+          <button class="gallery-filter-btn filter-btn" type="button" data-stage="system" aria-pressed="false">Hardware &amp; DAC (1)</button>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="card gallery-card" data-stage="setup">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/01-setup-disclaimer.png" data-caption="Step 1 of 7 — Terms of Use &amp; Hardware Disclaimer">
+              <img src="assets/gallery/01-setup-disclaimer.png" alt="arkaone-audioOS Setup Step 1 Hardware Disclaimer" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Step 1 · Disclaimer</span>
+              <h3>Terms &amp; 0dBFS Safety Notice</h3>
+              <p>Requires reading and scrolling through the full-scale 0dBFS &amp; read-only storage notice before unlocking setup.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="setup">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/02-setup-mode.png" data-caption="Step 2 of 7 — New Installation vs. Upgrade / Restore">
+              <img src="assets/gallery/02-setup-mode.png" alt="arkaone-audioOS Setup Step 2 Installation Mode" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Step 2 · Mode</span>
+              <h3>New Installation or Restore</h3>
+              <p>Choose a fresh appliance setup or restore an existing Partition 2 backup.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="setup">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/03-setup-name.png" data-caption="Step 3 of 7 — Listener Name &amp; Voice Greeting">
+              <img src="assets/gallery/03-setup-name.png" alt="arkaone-audioOS Setup Step 3 Listener Name" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Step 3 · Personalize</span>
+              <h3>Listener Name &amp; Call Sign</h3>
+              <p>Personalizes dashboard greetings and offline "Arka" Voice Assistant responses.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="setup">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/04-setup-audio-dac.png" data-caption="Step 5 of 7 — Music Storage Path (Local/USB, SMB, NFS, Cloud)">
+              <img src="assets/gallery/04-setup-audio-dac.png" alt="arkaone-audioOS Setup Step 5 Music Storage Path" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Step 5 · Storage</span>
+              <h3>Unified Read-Only Music Sources</h3>
+              <p>Mount Local/USB drives, Samba (SMB), NFS shares, or Rclone Cloud storage safely read-only.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="setup">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/00-dashboard-widgets.png" data-caption="Dashboard Widget Presets — Pure Audiophile, Vinyl &amp; Analog Rig, Listener Queue, Command Center">
+              <img src="assets/gallery/00-dashboard-widgets.png" alt="arkaone-audioOS Customizable Dashboard Widgets" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Onboarding · Layout</span>
+              <h3>Customizable Dashboard Widgets</h3>
+              <p>Pick a starter layout preset or toggle Live Lyrics, RT Jitter, CPU Core Isolation, and Storage widgets.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="player">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/06-home-dashboard.png" data-caption="Main Appliance Dashboard — Live Transport, Library Indexing &amp; Quick Dock">
+              <img src="assets/gallery/06-home-dashboard.png" alt="arkaone-audioOS Main Home Dashboard" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Player · Home</span>
+              <h3>Live Transport &amp; Studio Dashboard</h3>
+              <p>Top transport bar, personalized greeting, quick dock for Library, DSP, Quality Guard, System, and Plugins.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="player">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/08-dsp-quality-guard.png" data-caption="Equalizer DSP — Biquad Peaking &amp; Shelf Controls with Bypass Toggle">
+              <img src="assets/gallery/08-dsp-quality-guard.png" alt="arkaone-audioOS Equalizer DSP Panel" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">Player · DSP</span>
+              <h3>Parametric Equalizer &amp; Bypass</h3>
+              <p>Real-time biquad peaking/shelf sliders with instant bit-perfect bypass and preset management.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="card gallery-card" data-stage="system">
+            <button type="button" class="gallery-thumb-btn" data-full="assets/gallery/09-system-settings.png" data-caption="Core 3 Hardware Output (Isolated) — USB DAC Detection, Bit-Perfect Lock &amp; Analog Voicing">
+              <img src="assets/gallery/09-system-settings.png" alt="arkaone-audioOS Core 3 Isolated Hardware Output and Analog Voicing" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="gallery-step">System · Audio Output</span>
+              <h3>Isolated Core 3 DAC &amp; Voicing</h3>
+              <p>Direct ALSA USB/I2S DAC detection, 0dBFS Bit-Perfect Master Volume Lock, Zero-Bus RAM Preload, and Analog Sound Voicing.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- User Guide -->
+    <section id="userguide" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Complete Operator Manual</span>
+          <h2 class="section-title">How to Use arkaone-audioOS</h2>
+          <p class="section-subtitle">
+            From flashing your first SD card to configuring bit-perfect DAC output, DSP, and over-the-air updates.
+          </p>
+          <div class="guide-actions" style="margin-block-start: 0.65rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem;">
+            <a href="assets/USER_GUIDE.pdf" download="arkaone-audioOS-USER_GUIDE.pdf" class="btn btn-primary">Download Full User Guide (PDF)</a>
+            <a href="assets/USER_GUIDE.pdf" target="_blank" rel="noopener" class="btn btn-secondary">View User Guide PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="grid-3 userguide-grid">
+          <article class="card">
+            <h3>1. Flash &amp; First Boot</h3>
+            <ul class="feature-list">
+              <li>Download the <code>.img.xz</code> file for your board above and flash it to an 8 GB+ microSD card or USB/NVMe drive using <strong>balenaEtcher</strong>, <strong>Raspberry Pi Imager</strong> (choose <em>Use custom</em> and skip OS customisation), <strong>Rufus</strong>, or <code>dd</code>.</li>
+              <li>Connect your USB DAC (or I2S HAT) and Ethernet/power, then open <code>http://arkaone-audioos.local</code> from any browser—or use the attached HDMI touchscreen directly.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>2. Complete the 7-Step Setup Wizard</h3>
+            <ul class="feature-list">
+              <li>Scroll and accept the <strong>0dBFS Hardware Disclaimer</strong>, choose <strong>New Installation</strong>, enter your listener name, and configure LAN/Wi-Fi.</li>
+              <li>Select your <strong>Music Storage Path</strong> (Local/USB auto-mount, SMB, NFS, or Rclone Cloud) and confirm your detected DAC before clicking <strong>Save &amp; Launch Player</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>3. Play Music, Radio &amp; Wireless Streams</h3>
+            <ul class="feature-list">
+              <li>Browse indexed tracks, build queues, or save smart playlists from the bottom dock. Use <strong>Spotify Soloist</strong>, <strong>AirPlay</strong>, <strong>UPnP/DLNA</strong>, or <strong>Bluetooth</strong>—arkaone-audioOS switches sources automatically.</li>
+              <li>Click the <strong>Microphone</strong> icon to speak commands to the offline <strong>"Arka" Voice Assistant</strong> (e.g., <em>"Play jazz"</em>, <em>"Next track"</em>, <em>"Set volume to 50%"</em>).</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>4. Tune Bit-Perfect Output, Voicing &amp; Quality Guard</h3>
+            <ul class="feature-list">
+              <li>Open <strong>Audio Settings</strong> to verify <strong>Core 3 Isolated Output</strong>, <strong>Bit-Perfect Master Volume Lock</strong>, and <strong>Zero-Bus RAM Preload</strong>.</li>
+              <li>Enable <strong>Audio Quality Guard</strong> (<code>Auto Enhance</code>, <code>Propose</code>, <code>Manual</code>, or <code>Bypass</code>) to inspect PCM masters, repair vinyl clicks/clipping, or run <strong>Phone-Mic / REW Room Correction</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>5. Display Studio, VU Meter &amp; Supported Formats</h3>
+            <ul class="feature-list">
+              <li>Supports <code>FLAC</code>, <code>WAV</code>, <code>AIFF</code>, <code>DSF/DFF</code> (up to DSD512), <code>MP3</code>, <code>AAC</code>, <code>M4A</code>, <code>OGG</code>, <code>OPUS</code>, <code>WavPack</code>, and <code>APE</code>.</li>
+              <li>Customize <strong>arkaone Glass</strong>, <strong>OLED Pure Black</strong>, or <strong>Winamp Classic</strong> skins, persistent wallpapers, and the calibrated <strong>Analog VU Meter</strong> (<code>-18</code>, <code>-14</code>, <code>-12 dBFS</code>).</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>6. OTA Updates, Backups &amp; HTTPS Voice</h3>
+            <ul class="feature-list">
+              <li>Apply atomic <code>.ao-ota</code> system updates and back up or restore your Partition 2 configuration (<code>/mnt/persist</code>) from <strong>System</strong>.</li>
+              <li>Enable <strong>Dual-Port HTTPS (:8443)</strong> and trust the local root certificate (<code>arkaone-root-ca.crt</code>) for browser microphone access to the <strong>"Arka"</strong> Voice Assistant.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="galleryLightbox" class="gallery-lightbox" aria-label="Screenshot preview">
+      <div class="lightbox-inner">
+        <div class="lightbox-head">
+          <span id="lightboxCaption">Screenshot Preview</span>
+          <button id="lightboxCloseBtn" type="button" class="btn btn-secondary btn-sm">Close ✕</button>
+        </div>
+        <img id="lightboxImg" src="" alt="">
+      </div>
+    </dialog>
   </main>
 
   <!-- Contact & Footer -->
@@ -437,7 +790,7 @@
             <li><a href="#overview">Overview</a></li>
             <li><a href="#architecture">Architecture</a></li>
             <li><a href="#dsp">DSP &amp; Forensics</a></li>
-            <li><a href="#boards">Supported Boards</a></li>
+            <li><a href="#boards">Supported Devices</a></li>
             <li><a href="#editions">Editions &amp; Donate</a></li>
           </ul>
         </div>
@@ -446,7 +799,7 @@
           <ul class="footer-links">
             <li>Email: <a href="mailto:audioos@arkaone.net">audioos@arkaone.net</a></li>
             <li>Mobile: <a href="tel:+917907157650">+91 7907157650</a></li>
-            <li>Website: <a href="https://www.arkaone.net" target="_blank" rel="noopener">www.arkaone.net</a></li>
+            <li>Website: <a href="https://audioos.arkaone.net" target="_blank" rel="noopener">audioos.arkaone.net</a></li>
           </ul>
         </div>
       </div>

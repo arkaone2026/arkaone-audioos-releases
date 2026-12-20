@@ -1,0 +1,9 @@
+{
+  "name": "arkaone-audioOS",
+  "short_name": "arkaone-audioOS",
+  "description": "Bit-Perfect PREEMPT_RT Linux Audio OS & Headless Music Streamer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#081325",
+  "theme_color": "#0B192C"
+}

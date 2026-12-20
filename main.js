@@ -96,7 +96,7 @@ if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
   }
 
   // Board architecture filter
-  const filterBtns = document.querySelectorAll('.filter-btn');
+  const filterBtns = document.querySelectorAll('.filter-btn:not(.gallery-filter-btn)');
   const boardCards = document.querySelectorAll('.board-card');
   filterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -107,6 +107,40 @@ if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
       });
     });
   });
+
+  // Gallery stage filter & native <dialog> lightbox
+  const galleryFilterBtns = document.querySelectorAll('.gallery-filter-btn');
+  const galleryCards = document.querySelectorAll('.gallery-card');
+  galleryFilterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const stage = btn.dataset.stage || 'all';
+      galleryFilterBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      galleryCards.forEach((card) => {
+        card.hidden = stage !== 'all' && card.dataset.stage !== stage;
+      });
+    });
+  });
+
+  const lightbox = document.getElementById('galleryLightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+  if (lightbox && lightboxImg && lightboxCaption) {
+    document.querySelectorAll('.gallery-thumb-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        lightboxImg.src = btn.dataset.full || '';
+        lightboxImg.alt = btn.dataset.caption || '';
+        lightboxCaption.textContent = btn.dataset.caption || 'Screenshot Preview';
+        if (typeof lightbox.showModal === 'function') lightbox.showModal();
+      });
+    });
+    if (lightboxCloseBtn) {
+      lightboxCloseBtn.addEventListener('click', () => lightbox.close());
+    }
+    lightbox.addEventListener('click', (ev) => {
+      if (ev.target === lightbox) lightbox.close();
+    });
+  }
 
   // Scrollspy active section indicator
   const navLinks = Array.from(document.querySelectorAll('.site-menu .nav-link'));
