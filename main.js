@@ -169,9 +169,7 @@ if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
     sections.forEach((sec) => io.observe(sec));
   }
   // Embedded GitHub Release Downloader
-  // Set DOWNLOAD_PROXY_BASE (e.g., 'https://dl.arkaone.net') to route private-repo downloads through your own proxy/Worker.
   const RELEASE_REPO = 'arkaone2026/arkaone-audioos-releases';
-  const DOWNLOAD_PROXY_BASE = '';
   const releaseVersionText = document.getElementById('releaseVersionText');
   const boardSelect = document.getElementById('boardSelect');
   const downloadImageBtn = document.getElementById('downloadImageBtn');
@@ -182,21 +180,6 @@ if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
   function updateDownloadButton() {
     if (!boardSelect || !downloadImageBtn || !releaseAssetInfo) return;
     const board = boardSelect.value;
-    if (DOWNLOAD_PROXY_BASE) {
-      downloadImageBtn.href = `${DOWNLOAD_PROXY_BASE}/download/${encodeURIComponent(board)}`;
-      const match = releaseAssets.find((a) => a.board === board);
-      if (match) {
-        downloadImageBtn.textContent = `Download ${board} (.img.xz)`;
-        const mb = (match.size / (1024 * 1024)).toFixed(1);
-        releaseAssetInfo.textContent = `${match.name} (${mb} MB) — ${releaseTag}`;
-      } else {
-        downloadImageBtn.textContent = `Download ${board} Image`;
-        releaseAssetInfo.textContent = releaseTag
-          ? `Ready to download ${board} (${releaseTag}).`
-          : `Routed via ${DOWNLOAD_PROXY_BASE} for ${board}.`;
-      }
-      return;
-    }
     const match = releaseAssets.find(
       (a) => a.name && a.name.includes(board) && a.name.endsWith('.img.xz')
     );
@@ -216,44 +199,25 @@ if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
 
   if (boardSelect && downloadImageBtn) {
     boardSelect.addEventListener('change', updateDownloadButton);
-    if (!DOWNLOAD_PROXY_BASE) {
-      fetch(`https://api.github.com/repos/${RELEASE_REPO}/releases/latest`, {
-        headers: { Accept: 'application/vnd.github+json' },
+    fetch(`https://api.github.com/repos/${RELEASE_REPO}/releases/latest`, {
+      headers: { Accept: 'application/vnd.github+json' },
+    })
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error('HTTP ' + res.status))))
+      .then((data) => {
+        releaseTag = data.tag_name || '';
+        releaseAssets = Array.isArray(data.assets) ? data.assets : [];
+        if (releaseVersionText) {
+          releaseVersionText.textContent = releaseTag
+            ? `Latest Release: ${releaseTag}`
+            : 'Latest Release on GitHub';
+        }
+        updateDownloadButton();
       })
-        .then((res) => (res.ok ? res.json() : Promise.reject(new Error('HTTP ' + res.status))))
-        .then((data) => {
-          releaseTag = data.tag_name || '';
-          releaseAssets = Array.isArray(data.assets) ? data.assets : [];
-          if (releaseVersionText) {
-            releaseVersionText.textContent = releaseTag
-              ? `Latest Release: ${releaseTag}`
-              : 'Latest Release on GitHub';
-          }
-          updateDownloadButton();
-        })
-        .catch(() => {
-          if (releaseVersionText) {
-            releaseVersionText.textContent = 'Latest Release available on GitHub Releases';
-          }
-          updateDownloadButton();
-        });
-    } else {
-      fetch(`${DOWNLOAD_PROXY_BASE}/latest`)
-        .then((res) => (res.ok ? res.json() : Promise.reject(new Error('HTTP ' + res.status))))
-        .then((data) => {
-          releaseTag = data.tag || '';
-          releaseAssets = Array.isArray(data.boards) ? data.boards : [];
-          if (releaseVersionText) {
-            releaseVersionText.textContent = releaseTag
-              ? `Latest Release: ${releaseTag}`
-              : 'Managed Download Gateway';
-          }
-          updateDownloadButton();
-        })
-        .catch(() => {
-          if (releaseVersionText) releaseVersionText.textContent = 'Managed Download Gateway';
-          updateDownloadButton();
-        });
-    }
+      .catch(() => {
+        if (releaseVersionText) {
+          releaseVersionText.textContent = 'Latest Release available on GitHub Releases';
+        }
+        updateDownloadButton();
+      });
   }
 })();
