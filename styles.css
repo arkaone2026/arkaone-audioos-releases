@@ -166,7 +166,7 @@ a {
   align-items: center;
   justify-content: space-between;
   gap: clamp(0.45rem, 1.5vw, 1rem);
-  min-block-size: clamp(54px, 6.2dvh, 64px);
+  min-block-size: clamp(60px, 7dvh, 70px);
 }
 
 @media (max-width: 519px) {
@@ -187,15 +187,15 @@ a {
 .brand-block {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.5rem;
   font-weight: 800;
-  font-size: 1.15rem;
+  font-size: 1.08rem;
   color: var(--text-heading);
 }
 
 .brand-logo-img {
   display: block;
-  block-size: 36px;
+  block-size: 48px;
   inline-size: auto;
   border-radius: var(--radius-sm);
   object-fit: contain;
@@ -266,7 +266,7 @@ a {
 .nav-link {
   display: inline-flex;
   align-items: center;
-  padding: 0.42rem 0.28rem;
+  padding: 0.42rem 0.22rem;
   border-radius: var(--radius-sm);
   font-size: 0.72rem;
   font-weight: 600;
