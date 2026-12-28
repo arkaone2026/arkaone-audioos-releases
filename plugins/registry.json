@@ -292,8 +292,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "a873e52c7dbfcf4ebeb7e2427eb4257bef1a499c676f3aa6d828a2bc10225fc1",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/storage-smb-v1.0.0/storage-smb-1.0.0-arm64.aop",
+      "sha256": "7ca7b0707273853477f603ddf198c5462b75bcebccd6b0a0d2b672334c5514f7",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
