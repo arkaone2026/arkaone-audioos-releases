@@ -246,8 +246,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "c2c89a2fd226c40bda2c278b3a0a02538e66c8ad60e8ae0605f602756aa86c84",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/radio-v1.0.0/radio-1.0.0-arm64.aop",
+      "sha256": "d7b40b84f1e237562f3bbf054be03724d1adf840df2f069c88d70d2b912a6228",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
