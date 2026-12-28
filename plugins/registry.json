@@ -131,8 +131,8 @@
         "arm64",
         "amd64"
       ],
-      "download_url": "",
-      "sha256": "c2c9cb0cca70bc35bd5dab20a319cf07519ea45f6636a26237fe13aa895ece84",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/spotify-soloist-v1.0.0/spotify-soloist-1.0.0-arm64.aop",
+      "sha256": "7e31c88d00e02d94aa49afbc74616f6a0c699ac62a73092149e694e74f6866e9",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
