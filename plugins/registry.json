@@ -20,8 +20,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "0d7f1c7b7fb1597832902d46eca347dc4c7fa79ac205af7ca5a09978a42536c7",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/storagetransfer-v1.0.0/storagetransfer-1.0.0-arm64.aop",
+      "sha256": "07d6ba21e4541fc0af4fab716cf6ed9b8a022ca67eea9817bac254522b0ebb7e",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
