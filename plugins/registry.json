@@ -339,7 +339,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/scrobbler-v1.0.0/scrobbler-1.0.0-wasm.aop",
-      "sha256": "6e278ea8a74ae5ddf05ead0e08150d725c38bd1564e74810781b3b1e87f71c5b",
+      "sha256": "d62db8323f7df727141a91836826f18c967ebf0ba1b3eea5fa5ac60cc0a0b694",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
