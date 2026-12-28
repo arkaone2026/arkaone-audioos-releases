@@ -109,8 +109,8 @@
         "arm64",
         "amd64"
       ],
-      "download_url": "",
-      "sha256": "754087f700f33bd8e9d188d3b6e11901cb3a8b1d90e60bd19067c2c385be3377",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/recsys-v1.0.0/recsys-1.0.0-arm64.aop",
+      "sha256": "b32843c021765e333008f084df3cd485cd6d574404e0e64f53ff1df4037e7dfc",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
