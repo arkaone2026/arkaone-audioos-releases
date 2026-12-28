@@ -315,8 +315,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "f7f4503cb5096c0273c53baded7773fc6f92b71afd52cc188b8ff35d0643862d",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/storage-nfs-v1.0.0/storage-nfs-1.0.0-arm64.aop",
+      "sha256": "6461b500df3041448a1404f1805dd7a1dab09b26c3a5fa5e940eaf9cd0904fb0",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
