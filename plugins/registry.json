@@ -64,8 +64,8 @@
         "arm64",
         "amd64"
       ],
-      "download_url": "",
-      "sha256": "d73a589a65ec1c37541abe5d073674d4ba0c0cfd72a1523ebbb4a8c17d7804b6",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/quality-llm-offline-v1.0.0/quality-llm-offline-1.0.0-arm64.aop",
+      "sha256": "de3bd5aae6a2524e51b3a46514b6961935e2df37a214d893950682b817e45f5a",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
