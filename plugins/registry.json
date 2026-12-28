@@ -21,7 +21,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "0d7f1c7b7fb1597832902d46eca347dc4c7fa79ac205af7ca5a09978a42536c7",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -43,7 +43,7 @@
         "amd64"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/quality-guard-v1.2.0/quality-guard-1.2.0-arm64.aop",
-      "sha256": "89f45789daf050245d7506ae97a6da12355b4c66c68e4cd89b4f2d8d34ee056d",
+      "sha256": "4d80d4b61ed8e0fc89e324c415935f158fd31dae4a2461ce688f614be1bbc70c",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -65,7 +65,7 @@
         "amd64"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "d73a589a65ec1c37541abe5d073674d4ba0c0cfd72a1523ebbb4a8c17d7804b6",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -88,7 +88,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "9aa86bfd6cd69ec551a6e7efdd99e55deda81ceafb88115c372dfb5df7d36c6d",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -110,7 +110,7 @@
         "amd64"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "754087f700f33bd8e9d188d3b6e11901cb3a8b1d90e60bd19067c2c385be3377",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -132,7 +132,7 @@
         "amd64"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "c2c9cb0cca70bc35bd5dab20a319cf07519ea45f6636a26237fe13aa895ece84",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -155,7 +155,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "38c742ed3dfe98e8e48b0bc3c2179581a60c0ff2acdc13d2631b471e3f3c0f87",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -178,7 +178,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/meta-enrich-v1.0.0/meta-enrich-1.0.0-wasm.aop",
-      "sha256": "ae22f4e323f2e2c13c93810dde7c76db4a36b508ecd3f47e3f6f47ceb861b428",
+      "sha256": "36a700f7fa5d21fce2982484dded9d95a6debf5d46971e81989989dfb279a0f3",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -200,8 +200,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/airplay1-v1.0.0/airplay1-1.0.0-arm64.aop",
+      "sha256": "d566c1a77822644295720d88f73e8309030164ce4f4c9b6fef9eba418daa553e",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -224,7 +224,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "103099317bdd6a91038d1703b72ff4fff0728b8cd82e72dc88aaecd864a01aac",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -247,7 +247,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "c2c89a2fd226c40bda2c278b3a0a02538e66c8ad60e8ae0605f602756aa86c84",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -270,7 +270,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "81e1e339b7fc332e69a81396a01bafd8e71323f7b472076a2ab3634c7782a545",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -293,7 +293,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "a873e52c7dbfcf4ebeb7e2427eb4257bef1a499c676f3aa6d828a2bc10225fc1",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -316,7 +316,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "f7f4503cb5096c0273c53baded7773fc6f92b71afd52cc188b8ff35d0643862d",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -339,7 +339,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/scrobbler-v1.0.0/scrobbler-1.0.0-wasm.aop",
-      "sha256": "d62db8323f7df727141a91836826f18c967ebf0ba1b3eea5fa5ac60cc0a0b694",
+      "sha256": "c9882e852c7c82e46aeb78c842c7fa9572dcdda285aa3adddc45f45ae557408e",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -362,7 +362,7 @@
         "arm"
       ],
       "download_url": "",
-      "sha256": "",
+      "sha256": "b4b5d0ed4a4fa94ea64fee487f37d5010661669d2cb388ffe7d33aab7a2bad8b",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     }
   ]
