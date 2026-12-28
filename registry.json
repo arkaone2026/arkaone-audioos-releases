@@ -42,8 +42,8 @@
         "arm64",
         "amd64"
       ],
-      "download_url": "https://github.com/arkaone2026/arkaone-plugins/releases/download/quality-guard-v1.2.0/quality-guard-1.2.0-arm64.aop",
-      "sha256": "ee1e713b8ac2afc7778a6b303186308a4a6c16f9941a1cf98d4f527c1a022915",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/quality-guard-v1.2.0/quality-guard-1.2.0-arm64.aop",
+      "sha256": "d6bbaab59917699d17a7aeb6c3e68ae7d7bc41d07d29d9b8602a56fea9cdd427",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
