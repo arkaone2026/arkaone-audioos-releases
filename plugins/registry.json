@@ -269,8 +269,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "81e1e339b7fc332e69a81396a01bafd8e71323f7b472076a2ab3634c7782a545",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/bluetooth-v1.0.0/bluetooth-1.0.0-arm64.aop",
+      "sha256": "8ae914d402fc1afe212fc803b4f1857161cfd6087af1096a09aaabf0d8813aad",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
