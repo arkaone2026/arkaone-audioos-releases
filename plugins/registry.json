@@ -362,7 +362,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/sleep-timer-v1.0.0/sleep-timer-1.0.0-wasm.aop",
-      "sha256": "0866b840d612fc40916e92f4bbfdbef6a905615e67bb3ef2c41500359b86dc25",
+      "sha256": "f738b2b878c0687891097de40dc0e664a61e2b638a882ec1f67dd621a9df7529",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     }
   ]
