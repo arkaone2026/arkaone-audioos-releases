@@ -87,8 +87,8 @@
         "amd64",
         "arm"
       ],
-      "download_url": "",
-      "sha256": "9aa86bfd6cd69ec551a6e7efdd99e55deda81ceafb88115c372dfb5df7d36c6d",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/airplay2-v1.0.0/airplay2-1.0.0-arm64.aop",
+      "sha256": "3a33367794549d519f2516928e05ecbe00925d247d52205dadd1a84effbcedd1",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
