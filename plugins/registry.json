@@ -21,7 +21,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/storagetransfer-v1.0.0/storagetransfer-1.0.0-arm64.aop",
-      "sha256": "01ab1c1f2cdd49772ae8a401691e897b76660489090b13afd221de883b2c842d",
+      "sha256": "807ea747dfd0d8304ea05de89f5984d4371c9f289eb18401b171af4968fe2592",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
@@ -201,7 +201,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/airplay1-v1.0.0/airplay1-1.0.0-arm64.aop",
-      "sha256": "f3df4acf720df5d45aaf96255689c113dbd37dc1dff482eaf5f792e3c1b8a517",
+      "sha256": "e6c52d7a604f48278681beec3662ad34093a25b7c7410a729343c78a733026e0",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
