@@ -178,7 +178,7 @@
         "arm"
       ],
       "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/meta-enrich-v1.0.0/meta-enrich-1.0.0-wasm.aop",
-      "sha256": "d01e0cf90b0c7b44f46d8c3ca0f5c6a4d52718737ee22ea270d84b371120c47e",
+      "sha256": "2d1a44eec4a645838ad5a23285989195986b8624dc68cf79823927eed186fe58",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
