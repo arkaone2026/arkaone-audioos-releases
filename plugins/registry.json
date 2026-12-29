@@ -27,7 +27,7 @@
     {
       "id": "arkaone.quality_guard",
       "name": "Audio Forensics & Vinyl Restore",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "author": "ArkaOne",
       "description": "Auto vinyl rip detection (incl. MP3/M4A & mono crackle density), AR(16)/AR(32) de-click/de-pop, and STFT surface-noise reduction. Scales automatically with RAM (2 GB Standard / 4 GB High / 8 GB+ Studio).",
       "tier": "sidecar",
@@ -42,8 +42,8 @@
         "arm64",
         "amd64"
       ],
-      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/quality-guard-v1.3.0/quality-guard-1.3.0-arm64.aop",
-      "sha256": "89ede765afb23ee04645992f83c7ae824d09a1bb2cb5a39eb58df03b274fe2d8",
+      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/quality-guard-v1.3.1/quality-guard-1.3.1-arm64.aop",
+      "sha256": "9819e1c9b931a975948b5c9c48d9e1a62cc2f7289be19c5e828595a08dfa3791",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
