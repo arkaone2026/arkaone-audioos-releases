@@ -229,10 +229,11 @@
     },
     {
       "id": "arkaone.radio",
+      "disabled": true,
       "name": "Internet Radio & Icecast",
       "version": "1.0.0",
       "author": "ArkaOne",
-      "description": "Hi-res internet radio streaming.",
+      "description": "Bundled built-in by default as builtin.radio.",
       "tier": "sidecar",
       "category": "source",
       "min_ram_mb": 256,
@@ -246,16 +247,17 @@
         "amd64",
         "arm"
       ],
-      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/radio-v1.0.0/radio-1.0.0-arm64.aop",
+      "download_url": "",
       "sha256": "3a89187993d1cdbb78e6e0e8c0c8331b515f203239c5000de5e6ef4167a48014",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
     {
       "id": "arkaone.bluetooth",
+      "disabled": true,
       "name": "Bluetooth A2DP Sink",
       "version": "1.0.0",
       "author": "ArkaOne",
-      "description": "Bluetooth audio receiver & pairing manager.",
+      "description": "Bundled built-in by default as builtin.bluetooth.",
       "tier": "sidecar",
       "category": "source",
       "min_ram_mb": 256,
@@ -269,7 +271,7 @@
         "amd64",
         "arm"
       ],
-      "download_url": "https://github.com/arkaone2026/arkaone-audioos-releases/releases/download/bluetooth-v1.0.0/bluetooth-1.0.0-arm64.aop",
+      "download_url": "",
       "sha256": "c10e4f1037c2f059265e910439a686070cbf9a3a06dc131eca3dea8eb0906696",
       "repo_url": "https://github.com/arkaone/arkaone-plugins"
     },
